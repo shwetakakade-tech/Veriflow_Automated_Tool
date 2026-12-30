@@ -1,0 +1,6 @@
+{
+  "name": "VeriFlow QA",
+  "description": "End-to-end QA pipeline workbench for generating manual test cases, Rest Assured API specs, Playwright TypeScript UI tests, and Jenkins CI/CD execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
